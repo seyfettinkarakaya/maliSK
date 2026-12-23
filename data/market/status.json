@@ -6,14 +6,14 @@
    "role": "main",
    "asset": "fx",
    "first_date": "2000-01-03",
-   "last_date": "2026-12-22",
-   "rows": 6789,
+   "last_date": "2026-12-23",
+   "rows": 6790,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 0,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:30.880Z"
+   "checked_at": "2026-12-23T15:05:47.515Z"
   },
   "eur_try": {
    "label": "Euro/TL",
@@ -21,14 +21,14 @@
    "role": "main",
    "asset": "fx",
    "first_date": "2000-01-03",
-   "last_date": "2026-12-22",
-   "rows": 6789,
+   "last_date": "2026-12-23",
+   "rows": 6790,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 0,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:32.163Z"
+   "checked_at": "2026-12-23T15:05:48.544Z"
   },
   "gold_usd": {
    "label": "Ons altın",
@@ -36,14 +36,14 @@
    "role": "main",
    "asset": "gold",
    "first_date": "2011-06-01",
-   "last_date": "2026-12-21",
-   "rows": 5493,
+   "last_date": "2026-12-22",
+   "rows": 5494,
    "source": "alphavantage_metal",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:32.563Z"
+   "checked_at": "2026-12-23T15:05:49.054Z"
   },
   "silver_usd": {
    "label": "Ons gümüş",
@@ -51,14 +51,14 @@
    "role": "main",
    "asset": "silver",
    "first_date": "2011-06-01",
-   "last_date": "2026-12-21",
-   "rows": 5492,
+   "last_date": "2026-12-22",
+   "rows": 5493,
    "source": "alphavantage_metal",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:34.166Z"
+   "checked_at": "2026-12-23T15:05:50.490Z"
   },
   "gold_try_bist": {
    "label": "Borsa İstanbul altın",
@@ -66,14 +66,14 @@
    "role": "halal",
    "asset": "gold",
    "first_date": "2018-07-02",
-   "last_date": "2026-12-21",
-   "rows": 2104,
+   "last_date": "2026-12-22",
+   "rows": 2105,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:34.482Z"
+   "checked_at": "2026-12-23T15:05:50.864Z"
   },
   "bist100": {
    "label": "BIST 100",
@@ -81,14 +81,14 @@
    "role": "main",
    "asset": "equity_tr",
    "first_date": "2000-01-04",
-   "last_date": "2026-12-21",
-   "rows": 6758,
+   "last_date": "2026-12-22",
+   "rows": 6759,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:34.800Z"
+   "checked_at": "2026-12-23T15:05:51.196Z"
   },
   "bist_katilim_tum": {
    "label": "BIST Katılım Tüm",
@@ -96,14 +96,14 @@
    "role": "halal",
    "asset": "equity_tr",
    "first_date": "2021-10-01",
-   "last_date": "2026-12-21",
-   "rows": 1309,
+   "last_date": "2026-12-22",
+   "rows": 1310,
    "source": "bist_graphic",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:35.747Z"
+   "checked_at": "2026-12-23T15:05:52.144Z"
   },
   "bist_katilim_30": {
    "label": "BIST Katılım 30",
@@ -111,14 +111,14 @@
    "role": "halal",
    "asset": "equity_tr",
    "first_date": "2021-10-01",
-   "last_date": "2026-12-21",
-   "rows": 1309,
+   "last_date": "2026-12-22",
+   "rows": 1310,
    "source": "bist_graphic",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:36.015Z"
+   "checked_at": "2026-12-23T15:05:52.417Z"
   },
   "msci_world": {
    "label": "MSCI Dünya",
@@ -126,14 +126,14 @@
    "role": "main",
    "asset": "equity_foreign",
    "first_date": "1997-01-01",
-   "last_date": "2026-12-21",
-   "rows": 7819,
+   "last_date": "2026-12-22",
+   "rows": 7820,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:36.350Z"
+   "checked_at": "2026-12-23T15:05:52.671Z"
   },
   "msci_acwi": {
    "label": "MSCI Tüm Dünya",
@@ -141,14 +141,14 @@
    "role": "main",
    "asset": "equity_foreign",
    "first_date": "1997-01-01",
-   "last_date": "2026-12-21",
-   "rows": 7819,
+   "last_date": "2026-12-22",
+   "rows": 7820,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:36.596Z"
+   "checked_at": "2026-12-23T15:05:52.810Z"
   },
   "sp500": {
    "label": "S&P 500",
@@ -156,14 +156,14 @@
    "role": "main",
    "asset": "equity_foreign",
    "first_date": "2016-10-17",
-   "last_date": "2026-12-18",
-   "rows": 2558,
+   "last_date": "2026-12-22",
+   "rows": 2560,
    "source": "fred",
    "ok": true,
    "stale": false,
-   "age_days": 4,
+   "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:37.979Z"
+   "checked_at": "2026-12-23T15:05:53.902Z"
   },
   "cpi_tr": {
    "label": "TÜFE (2025=100)",
@@ -176,9 +176,9 @@
    "source": "evds",
    "ok": true,
    "stale": true,
-   "age_days": 51,
+   "age_days": 52,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:38.293Z"
+   "checked_at": "2026-12-23T15:05:54.205Z"
   },
   "cpi_tr_2003": {
    "label": "TÜFE (2003=100)",
@@ -191,9 +191,9 @@
    "source": "evds",
    "ok": true,
    "stale": true,
-   "age_days": 51,
+   "age_days": 52,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:38.609Z"
+   "checked_at": "2026-12-23T15:05:54.543Z"
   },
   "policy_rate_tr": {
    "label": "TCMB politika faizi",
@@ -201,14 +201,14 @@
    "role": "macro",
    "asset": "tl_fixed",
    "first_date": "2018-09-14",
-   "last_date": "2026-12-22",
-   "rows": 2076,
+   "last_date": "2026-12-23",
+   "rows": 2077,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 0,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:39.231Z"
+   "checked_at": "2026-12-23T15:05:55.183Z"
   },
   "funding_rate_tr": {
    "label": "TCMB ortalama fonlama",
@@ -216,14 +216,14 @@
    "role": "macro",
    "asset": "tl_fixed",
    "first_date": "2011-01-03",
-   "last_date": "2026-12-22",
-   "rows": 4015,
+   "last_date": "2026-12-23",
+   "rows": 4016,
    "source": "evds",
    "ok": true,
    "stale": false,
    "age_days": 0,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:39.552Z"
+   "checked_at": "2026-12-23T15:05:55.495Z"
   },
   "deposit_rate_tr": {
    "label": "TL mevduat faizi",
@@ -236,9 +236,9 @@
    "source": "evds",
    "ok": true,
    "stale": false,
-   "age_days": 11,
+   "age_days": 12,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:39.856Z"
+   "checked_at": "2026-12-23T15:05:55.822Z"
   },
   "us_10y": {
    "label": "ABD 10 yıllık faiz",
@@ -246,14 +246,14 @@
    "role": "macro",
    "asset": "macro",
    "first_date": "1990-01-02",
-   "last_date": "2026-12-18",
-   "rows": 9247,
+   "last_date": "2026-12-21",
+   "rows": 9248,
    "source": "fred",
    "ok": true,
    "stale": false,
-   "age_days": 4,
+   "age_days": 2,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:40.029Z"
+   "checked_at": "2026-12-23T15:05:56.108Z"
   },
   "us_real_10y": {
    "label": "ABD 10 yıllık reel faiz",
@@ -261,14 +261,14 @@
    "role": "macro",
    "asset": "macro",
    "first_date": "2003-01-02",
-   "last_date": "2026-12-18",
-   "rows": 5995,
+   "last_date": "2026-12-21",
+   "rows": 5996,
    "source": "fred",
    "ok": true,
    "stale": false,
-   "age_days": 4,
+   "age_days": 2,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:40.475Z"
+   "checked_at": "2026-12-23T15:05:56.264Z"
   },
   "usd_broad": {
    "label": "Geniş dolar endeksi",
@@ -281,9 +281,9 @@
    "source": "fred",
    "ok": true,
    "stale": false,
-   "age_days": 4,
+   "age_days": 5,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:40.685Z"
+   "checked_at": "2026-12-23T15:05:56.436Z"
   },
   "brent": {
    "label": "Brent petrol",
@@ -296,9 +296,9 @@
    "source": "fred",
    "ok": true,
    "stale": true,
-   "age_days": 7,
+   "age_days": 8,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:40.870Z"
+   "checked_at": "2026-12-23T15:05:56.606Z"
   },
   "vix": {
    "label": "VIX",
@@ -306,14 +306,14 @@
    "role": "macro",
    "asset": "macro",
    "first_date": "1990-01-02",
-   "last_date": "2026-12-21",
-   "rows": 9343,
+   "last_date": "2026-12-22",
+   "rows": 9344,
    "source": "fred",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:41.115Z"
+   "checked_at": "2026-12-23T15:05:56.783Z"
   },
   "msci_world_islamic": {
    "label": "MSCI Dünya İslami",
@@ -321,14 +321,14 @@
    "role": "halal",
    "asset": "equity_foreign",
    "first_date": "2007-06-01",
-   "last_date": "2026-12-21",
-   "rows": 5102,
+   "last_date": "2026-12-22",
+   "rows": 5103,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:36.945Z"
+   "checked_at": "2026-12-23T15:05:53.065Z"
   },
   "msci_acwi_islamic": {
    "label": "MSCI Tüm Dünya İslami",
@@ -336,14 +336,14 @@
    "role": "halal",
    "asset": "equity_foreign",
    "first_date": "2007-06-01",
-   "last_date": "2026-12-21",
-   "rows": 5102,
+   "last_date": "2026-12-22",
+   "rows": 5103,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:37.185Z"
+   "checked_at": "2026-12-23T15:05:53.181Z"
   },
   "msci_usa_islamic": {
    "label": "MSCI ABD İslami",
@@ -351,14 +351,14 @@
    "role": "halal",
    "asset": "equity_foreign",
    "first_date": "2007-06-01",
-   "last_date": "2026-12-21",
-   "rows": 5102,
+   "last_date": "2026-12-22",
+   "rows": 5103,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:37.443Z"
+   "checked_at": "2026-12-23T15:05:53.462Z"
   },
   "msci_usa": {
    "label": "MSCI ABD",
@@ -366,14 +366,14 @@
    "role": "main",
    "asset": "equity_foreign",
    "first_date": "1997-01-01",
-   "last_date": "2026-12-21",
-   "rows": 7819,
+   "last_date": "2026-12-22",
+   "rows": 7820,
    "source": "msci",
    "ok": true,
    "stale": false,
    "age_days": 1,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:37.701Z"
+   "checked_at": "2026-12-23T15:05:53.657Z"
   },
   "cpi_expect_12m_tr": {
    "label": "12 ay sonrası enflasyon beklentisi",
@@ -386,10 +386,10 @@
    "source": "evds",
    "ok": true,
    "stale": false,
-   "age_days": 21,
+   "age_days": 22,
    "errors": [],
-   "checked_at": "2026-12-22T15:14:38.922Z"
+   "checked_at": "2026-12-23T15:05:54.861Z"
   }
  },
- "generated_at": "2026-12-22T15:14:41.115Z"
+ "generated_at": "2026-12-23T15:05:56.783Z"
 }
